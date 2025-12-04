@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "516238110277",
+    "firebase_url": "https://naxoduormarioplan.firebaseio.com",
+    "project_id": "naxoduormarioplan",
+    "storage_bucket": "naxoduormarioplan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516238110277:android:135f2035f632c8df79fd2c",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1YyGsyW5bs_QkmgqQlLpo3TVQjWBIYMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516238110277:android:0bc538a0d184425479fd2c",
+        "android_client_info": {
+          "package_name": "com.naxochieng.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1YyGsyW5bs_QkmgqQlLpo3TVQjWBIYMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516238110277:android:eb33839ae9089fbe79fd2c",
+        "android_client_info": {
+          "package_name": "example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1YyGsyW5bs_QkmgqQlLpo3TVQjWBIYMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
